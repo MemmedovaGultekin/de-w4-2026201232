@@ -62,3 +62,5 @@ if __name__ == "__main__":
     setup_logging()
     load_day(args.date)
 # Step 4: Load aggregated daily metrics into DuckDB gold_sensor_daily
+
+# Step 5: Idempotent upsert via ON CONFLICT (sensor, day) DO UPDATE
