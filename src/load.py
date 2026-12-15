@@ -61,3 +61,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     setup_logging()
     load_day(args.date)
+# Step 4: Load aggregated daily metrics into DuckDB gold_sensor_daily
