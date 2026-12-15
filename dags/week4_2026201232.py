@@ -61,3 +61,4 @@ with DAG(
     )
 
     t_extract >> t_transform >> t_load
+# Step 6: Daily Airflow DAG orchestration (extract >> transform >> load)
