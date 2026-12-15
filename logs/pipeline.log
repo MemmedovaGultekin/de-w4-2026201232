@@ -12,3 +12,82 @@
 2026-12-15 22:16:56,607 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-01 | avg_temp=10.59 | max_pm25=51.2 | gt35_h=6
 2026-12-15 22:18:30,331 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-01 | day_rows=3 | total_gold_rows=3
 2026-12-15 22:18:34,703 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-01 | day_rows=3 | total_gold_rows=3
+2026-12-15 22:20:53,991 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-02&page=1&per_page=20 | attempt=0
+2026-12-15 22:20:53,995 | INFO | BRONZE_SAVED | day=2026-11-02 | page=1 | items=20 | file=data\bronze\2026-11-02\page_1.json
+2026-12-15 22:20:56,030 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-02&page=2&per_page=20 | attempt=0
+2026-12-15 22:20:56,033 | INFO | BRONZE_SAVED | day=2026-11-02 | page=2 | items=20 | file=data\bronze\2026-11-02\page_2.json
+2026-12-15 22:20:58,073 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-02&page=3&per_page=20 | attempt=0
+2026-12-15 22:20:58,083 | INFO | BRONZE_SAVED | day=2026-11-02 | page=3 | items=20 | file=data\bronze\2026-11-02\page_3.json
+2026-12-15 22:21:00,122 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-02&page=4&per_page=20 | attempt=0
+2026-12-15 22:21:00,124 | INFO | BRONZE_SAVED | day=2026-11-02 | page=4 | items=12 | file=data\bronze\2026-11-02\page_4.json
+2026-12-15 22:21:01,949 | INFO | TRANSFORM_DONE | day=2026-11-02 | silver=data\silver\day=2026-11-02\readings.parquet | gold_rows=3
+2026-12-15 22:21:01,949 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-02 | avg_temp=9.82 | max_pm25=47.1 | gt35_h=4
+2026-12-15 22:21:01,949 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-02 | avg_temp=12.42 | max_pm25=54.0 | gt35_h=8
+2026-12-15 22:21:01,950 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-02 | avg_temp=12.68 | max_pm25=39.3 | gt35_h=3
+2026-12-15 22:21:03,998 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-02 | day_rows=3 | total_gold_rows=6
+2026-12-15 22:21:07,765 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-03&page=1&per_page=20 | attempt=0
+2026-12-15 22:21:07,768 | INFO | BRONZE_SAVED | day=2026-11-03 | page=1 | items=20 | file=data\bronze\2026-11-03\page_1.json
+2026-12-15 22:21:09,810 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-03&page=2&per_page=20 | attempt=0
+2026-12-15 22:21:09,813 | INFO | BRONZE_SAVED | day=2026-11-03 | page=2 | items=20 | file=data\bronze\2026-11-03\page_2.json
+2026-12-15 22:21:11,867 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-03&page=3&per_page=20 | attempt=0
+2026-12-15 22:21:11,871 | INFO | BRONZE_SAVED | day=2026-11-03 | page=3 | items=20 | file=data\bronze\2026-11-03\page_3.json
+2026-12-15 22:21:13,913 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-03&page=4&per_page=20 | attempt=0
+2026-12-15 22:21:13,916 | INFO | BRONZE_SAVED | day=2026-11-03 | page=4 | items=12 | file=data\bronze\2026-11-03\page_4.json
+2026-12-15 22:21:15,480 | INFO | TRANSFORM_DONE | day=2026-11-03 | silver=data\silver\day=2026-11-03\readings.parquet | gold_rows=3
+2026-12-15 22:21:15,481 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-03 | avg_temp=10.09 | max_pm25=54.7 | gt35_h=8
+2026-12-15 22:21:15,481 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-03 | avg_temp=11.51 | max_pm25=58.4 | gt35_h=9
+2026-12-15 22:21:15,481 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-03 | avg_temp=12.5 | max_pm25=44.5 | gt35_h=8
+2026-12-15 22:21:17,013 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-03 | day_rows=3 | total_gold_rows=9
+2026-12-15 22:21:20,990 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-04&page=1&per_page=20 | attempt=0
+2026-12-15 22:21:20,993 | INFO | BRONZE_SAVED | day=2026-11-04 | page=1 | items=20 | file=data\bronze\2026-11-04\page_1.json
+2026-12-15 22:21:23,030 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-04&page=2&per_page=20 | attempt=0
+2026-12-15 22:21:23,040 | INFO | BRONZE_SAVED | day=2026-11-04 | page=2 | items=20 | file=data\bronze\2026-11-04\page_2.json
+2026-12-15 22:21:25,096 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-04&page=3&per_page=20 | attempt=0
+2026-12-15 22:21:25,107 | INFO | BRONZE_SAVED | day=2026-11-04 | page=3 | items=20 | file=data\bronze\2026-11-04\page_3.json
+2026-12-15 22:21:27,152 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-04&page=4&per_page=20 | attempt=0
+2026-12-15 22:21:27,155 | INFO | BRONZE_SAVED | day=2026-11-04 | page=4 | items=12 | file=data\bronze\2026-11-04\page_4.json
+2026-12-15 22:21:28,390 | INFO | TRANSFORM_DONE | day=2026-11-04 | silver=data\silver\day=2026-11-04\readings.parquet | gold_rows=3
+2026-12-15 22:21:28,391 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-04 | avg_temp=11.87 | max_pm25=57.0 | gt35_h=9
+2026-12-15 22:21:28,391 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-04 | avg_temp=13.48 | max_pm25=56.7 | gt35_h=6
+2026-12-15 22:21:28,391 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-04 | avg_temp=12.99 | max_pm25=40.7 | gt35_h=2
+2026-12-15 22:21:29,316 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-04 | day_rows=3 | total_gold_rows=12
+2026-12-15 22:21:32,438 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-05&page=1&per_page=20 | attempt=0
+2026-12-15 22:21:32,441 | INFO | BRONZE_SAVED | day=2026-11-05 | page=1 | items=20 | file=data\bronze\2026-11-05\page_1.json
+2026-12-15 22:21:34,472 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-05&page=2&per_page=20 | attempt=0
+2026-12-15 22:21:34,474 | INFO | BRONZE_SAVED | day=2026-11-05 | page=2 | items=20 | file=data\bronze\2026-11-05\page_2.json
+2026-12-15 22:21:36,524 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-05&page=3&per_page=20 | attempt=0
+2026-12-15 22:21:36,528 | INFO | BRONZE_SAVED | day=2026-11-05 | page=3 | items=20 | file=data\bronze\2026-11-05\page_3.json
+2026-12-15 22:21:38,578 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-05&page=4&per_page=20 | attempt=0
+2026-12-15 22:21:38,581 | INFO | BRONZE_SAVED | day=2026-11-05 | page=4 | items=12 | file=data\bronze\2026-11-05\page_4.json
+2026-12-15 22:21:39,633 | INFO | TRANSFORM_DONE | day=2026-11-05 | silver=data\silver\day=2026-11-05\readings.parquet | gold_rows=3
+2026-12-15 22:21:39,634 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-05 | avg_temp=11.33 | max_pm25=47.4 | gt35_h=5
+2026-12-15 22:21:39,634 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-05 | avg_temp=10.03 | max_pm25=47.0 | gt35_h=7
+2026-12-15 22:21:39,634 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-05 | avg_temp=12.21 | max_pm25=47.5 | gt35_h=8
+2026-12-15 22:21:40,727 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-05 | day_rows=3 | total_gold_rows=15
+2026-12-15 22:21:43,818 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-06&page=1&per_page=20 | attempt=0
+2026-12-15 22:21:43,835 | INFO | BRONZE_SAVED | day=2026-11-06 | page=1 | items=20 | file=data\bronze\2026-11-06\page_1.json
+2026-12-15 22:21:45,896 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-06&page=2&per_page=20 | attempt=0
+2026-12-15 22:21:45,899 | INFO | BRONZE_SAVED | day=2026-11-06 | page=2 | items=20 | file=data\bronze\2026-11-06\page_2.json
+2026-12-15 22:21:47,943 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-06&page=3&per_page=20 | attempt=0
+2026-12-15 22:21:47,947 | INFO | BRONZE_SAVED | day=2026-11-06 | page=3 | items=20 | file=data\bronze\2026-11-06\page_3.json
+2026-12-15 22:21:49,973 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-06&page=4&per_page=20 | attempt=0
+2026-12-15 22:21:49,976 | INFO | BRONZE_SAVED | day=2026-11-06 | page=4 | items=12 | file=data\bronze\2026-11-06\page_4.json
+2026-12-15 22:21:51,291 | INFO | TRANSFORM_DONE | day=2026-11-06 | silver=data\silver\day=2026-11-06\readings.parquet | gold_rows=3
+2026-12-15 22:21:51,292 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-06 | avg_temp=13.02 | max_pm25=61.3 | gt35_h=4
+2026-12-15 22:21:51,292 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-06 | avg_temp=10.73 | max_pm25=50.1 | gt35_h=4
+2026-12-15 22:21:51,292 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-06 | avg_temp=12.07 | max_pm25=41.0 | gt35_h=6
+2026-12-15 22:21:52,266 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-06 | day_rows=3 | total_gold_rows=18
+2026-12-15 22:21:55,702 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-07&page=1&per_page=20 | attempt=0
+2026-12-15 22:21:55,705 | INFO | BRONZE_SAVED | day=2026-11-07 | page=1 | items=20 | file=data\bronze\2026-11-07\page_1.json
+2026-12-15 22:21:57,759 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-07&page=2&per_page=20 | attempt=0
+2026-12-15 22:21:57,764 | INFO | BRONZE_SAVED | day=2026-11-07 | page=2 | items=20 | file=data\bronze\2026-11-07\page_2.json
+2026-12-15 22:21:59,811 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-07&page=3&per_page=20 | attempt=0
+2026-12-15 22:21:59,826 | INFO | BRONZE_SAVED | day=2026-11-07 | page=3 | items=20 | file=data\bronze\2026-11-07\page_3.json
+2026-12-15 22:22:01,879 | WARNING | RETRY | status=503 | retry_after=None | wait=0.648s | attempt=1/6 | url=http://localhost:8000/v1/readings?date=2026-11-07&page=4&per_page=20
+2026-12-15 22:22:04,569 | INFO | HTTP 200 | url=http://localhost:8000/v1/readings?date=2026-11-07&page=4&per_page=20 | attempt=1
+2026-12-15 22:22:04,571 | INFO | BRONZE_SAVED | day=2026-11-07 | page=4 | items=12 | file=data\bronze\2026-11-07\page_4.json
+2026-12-15 22:22:05,683 | INFO | TRANSFORM_DONE | day=2026-11-07 | silver=data\silver\day=2026-11-07\readings.parquet | gold_rows=3
+2026-12-15 22:22:05,683 | INFO | GOLD_PREVIEW | sensor=S48-1 | day=2026-11-07 | avg_temp=12.98 | max_pm25=52.2 | gt35_h=5
+2026-12-15 22:22:05,684 | INFO | GOLD_PREVIEW | sensor=S48-2 | day=2026-11-07 | avg_temp=10.61 | max_pm25=42.5 | gt35_h=4
+2026-12-15 22:22:05,684 | INFO | GOLD_PREVIEW | sensor=S48-3 | day=2026-11-07 | avg_temp=11.43 | max_pm25=37.6 | gt35_h=2
+2026-12-15 22:22:06,821 | INFO | LOAD_IDEMPOTENT_OK | day=2026-11-07 | day_rows=3 | total_gold_rows=21
