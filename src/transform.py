@@ -89,3 +89,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     setup_logging()
     transform_day(args.date)
+# Step 3: Bronze JSON to Silver Parquet and daily Gold metrics
