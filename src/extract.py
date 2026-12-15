@@ -105,3 +105,5 @@ if __name__ == "__main__":
     setup_logging()
     list(iter_day_pages(args.date))
 # Step 1: Paginated Bronze extraction for /v1/readings
+
+# Step 2: Exponential backoff + jitter + Retry-After for 429/503
