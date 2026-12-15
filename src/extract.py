@@ -104,3 +104,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     setup_logging()
     list(iter_day_pages(args.date))
+# Step 1: Paginated Bronze extraction for /v1/readings
